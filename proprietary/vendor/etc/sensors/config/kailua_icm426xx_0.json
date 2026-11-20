@@ -151,13 +151,13 @@
     },
     ".orient":{
       "owner": "icm426xx",
-      "x":{ "type": "str", "ver": "3",
-        "data": "+x"
-      },
-      "y":{ "type": "str", "ver": "3",
+      "x":{ "type": "str", "ver": "2",
         "data": "-y"
       },
-      "z":{ "type": "str", "ver": "3",
+      "y":{ "type": "str", "ver": "2",
+        "data": "-x"
+      },
+      "z":{ "type": "str", "ver": "2",
         "data": "-z"
       }
     },
