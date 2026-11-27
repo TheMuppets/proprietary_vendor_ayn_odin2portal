@@ -21,6 +21,4 @@ AB_OTA_PARTITIONS += \
     tz \
     uefi \
     uefisecapp \
-    xbl \
-    xbl_config \
     xbl_ramdump

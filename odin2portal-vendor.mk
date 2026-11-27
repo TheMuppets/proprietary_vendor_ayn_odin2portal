@@ -6,7 +6,12 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/ayn/odin2portal
 
 PRODUCT_COPY_FILES += \
+    vendor/ayn/odin2portal/proprietary/odm/etc/firmware/mdss_dsi_icna3512_dsc_cmd/xbl.img:$(TARGET_COPY_OUT_ODM)/etc/firmware/mdss_dsi_icna3512_dsc_cmd/xbl.img \
+    vendor/ayn/odin2portal/proprietary/odm/etc/firmware/mdss_dsi_icna3512_dsc_cmd/xbl_config.img:$(TARGET_COPY_OUT_ODM)/etc/firmware/mdss_dsi_icna3512_dsc_cmd/xbl_config.img \
+    vendor/ayn/odin2portal/proprietary/odm/etc/firmware/mdss_dsi_vtdr6130_dsc_cmd/xbl.img:$(TARGET_COPY_OUT_ODM)/etc/firmware/mdss_dsi_vtdr6130_dsc_cmd/xbl.img \
+    vendor/ayn/odin2portal/proprietary/odm/etc/firmware/mdss_dsi_vtdr6130_dsc_cmd/xbl_config.img:$(TARGET_COPY_OUT_ODM)/etc/firmware/mdss_dsi_vtdr6130_dsc_cmd/xbl_config.img \
     vendor/ayn/odin2portal/proprietary/vendor/etc/display/qdcm_calib_data_icna3512_amoled_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_icna3512_amoled_panel_with_DSC.json \
+    vendor/ayn/odin2portal/proprietary/vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_cmd_mode_dsi_visionox_1080p_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_vtdr6130_amoled_cmd_mode_dsi_visionox_1080p_panel_with_DSC.json \
     vendor/ayn/odin2portal/proprietary/vendor/etc/sensors/config/kailua_icm426xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kailua_icm426xx_0.json \
     vendor/ayn/odin2portal/proprietary/vendor/firmware/adsp.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/adsp.b00 \
     vendor/ayn/odin2portal/proprietary/vendor/firmware/adsp.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/adsp.b01 \
